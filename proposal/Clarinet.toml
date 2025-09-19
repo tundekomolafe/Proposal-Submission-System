@@ -1,0 +1,11 @@
+[project]
+name = "proposal"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.submission]
+path = "contracts/submission.clar"
+depends_on = []
